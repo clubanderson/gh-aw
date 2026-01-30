@@ -244,7 +244,7 @@ func TestConstantValues(t *testing.T) {
 		{"SkipCheckOkOutput", SkipCheckOkOutput, "skip_check_ok"},
 		{"SkipNoMatchCheckOkOutput", SkipNoMatchCheckOkOutput, "skip_no_match_check_ok"},
 		{"CommandPositionOkOutput", CommandPositionOkOutput, "command_position_ok"},
-		{"ActivatedOutput", ActivatedOutput, "activated"},
+		{"SuccessOutput", SuccessOutput, "success"},
 		{"DefaultActivationJobRunnerImage", DefaultActivationJobRunnerImage, "ubuntu-slim"},
 	}
 

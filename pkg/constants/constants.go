@@ -526,7 +526,12 @@ const SkipCheckOkOutput = "skip_check_ok"
 const SkipNoMatchCheckOkOutput = "skip_no_match_check_ok"
 const CommandPositionOkOutput = "command_position_ok"
 const MatchedCommandOutput = "matched_command"
-const ActivatedOutput = "activated"
+
+// SuccessOutput is the standard output name for job success status.
+// All jobs (pre_activation, activation, agent, and downstream jobs) emit this output
+// to indicate successful completion. Downstream jobs use always() && !cancelled()
+// combined with checking this output to ensure proper execution chain handling.
+const SuccessOutput = "success"
 
 // Agentic engine name constants using EngineName type for type safety
 const (
